@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="37 real Black Friday 2026 deals, each checked at its store on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <h1>Deal<span class="accent">Beacon</span></h1>
+    </div>
+    <p class="tagline">Black Friday 2026, checked deal by deal — 37 real prices from Amazon, Best Buy and Walmart, each with its store link and an honest verdict.</p>
+    <p class="checked-line" id="checked-label">All prices checked 27 Nov 2026, 14:00 WIB · Sources named on every deal.</p>
+  </div>
+</header>
+
+<main>
+  <section class="top-picks" aria-label="Best deals of the day">
+    <h2>Best of the day — true lows first</h2>
+    <div class="pick-strip" id="top-picks"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="search-row">
+      <input type="search" id="search-box" placeholder="Search deals — try “AirPods”, “TV” or “Dyson”…" aria-label="Search deals">
+      <select id="store-filter" aria-label="Filter by store"></select>
+      <select id="discount-filter" aria-label="Filter by minimum discount">
+        <option value="">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <select id="verdict-filter" aria-label="Filter by verdict">
+        <option value="">All verdicts</option>
+        <option value="true-low">True lows only</option>
+      </select>
+      <select id="sort-select" aria-label="Sort deals">
+        <option value="best">Sort: best deal first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="savings">Biggest saving ($)</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+      </select>
+    </div>
+    <div class="chip-row" id="category-chips" aria-label="Filter by category"></div>
+    <div class="chip-row">
+      <button type="button" class="reset-btn" id="reset-filters">Reset all filters</button>
+    </div>
+  </section>
+
+  <p class="result-count" id="result-count">Showing 37 of 37 deals</p>
+
+  <section class="deal-grid" id="deal-grid" aria-label="Black Friday deals"></section>
+  <p class="empty-note" id="empty-note" hidden>No deals match those filters. Try clearing the search or lowering the minimum discount.</p>
+
+  <section class="how-it-works">
+    <h2>How these deals were checked</h2>
+    <p>Every deal on this page was found and checked in one session on 27 November 2026. The price was read at the store named, or in a deals roundup that names the store and the price — the source is printed on every card, with the check time.</p>
+    <ul>
+      <li><strong>True low</strong> — the source calls it the lowest price ever, or the lowest of the year.</li>
+      <li><strong>Strong deal</strong> — a deep, real cut on the usual price.</li>
+      <li><strong>Routine sale</strong> — a small cut on a product that is often discounted; buy it only if you need it now.</li>
+    </ul>
+    <p>Prices move all day on Black Friday. The store link opens the store's own page for the product — check the price at checkout before you buy.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>DealBeacon is an independent deal finder built for the make.fun Black Friday bounty. It is not affiliated with Amazon, Best Buy, Walmart or any brand named here. Prices were checked 27 Nov 2026, 14:00 WIB and may have changed since.</p>
+</footer>
+</body>
+</html>
